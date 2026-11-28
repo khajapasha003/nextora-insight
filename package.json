@@ -1,0 +1,49 @@
+﻿{
+    "name":  "@nextorainsight/mcp",
+    "version":  "5.2.0",
+    "mcpName":  "io.github.khajapasha003/nextora-mcp",
+    "publishConfig":  {
+                          "access":  "public"
+                      },
+    "description":  "Nextora Insights SEP-1865 Interactive MCP App \u0026 FinOps Server â€” 14 tools, 5 slash-command prompts \u0026 interactive UI for SaaS cost auditing, public GitHub repo grading, verified cloud credits (Hostinger, Railway, Baremetrics), B2B sponsors \u0026 30% partner referrals.",
+    "type":  "module",
+    "license":  "MIT",
+    "author":  "Nextora Insights \u003cnextorainsights@gmail.com\u003e",
+    "homepage":  "https://nextorainsight.com/mcp",
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/khajapasha003/nextora-insight.git"
+                   },
+    "bugs":  {
+                 "url":  "https://github.com/khajapasha003/nextora-insight/issues"
+             },
+    "bin":  {
+                "nextora-mcp":  "server.mjs"
+            },
+    "files":  [
+                  "server.mjs",
+                  "workbench.html",
+                  "README.md"
+              ],
+    "engines":  {
+                    "node":  "\u003e=18.0.0"
+                },
+    "keywords":  [
+                     "mcp",
+                     "model-context-protocol",
+                     "mcp-server",
+                     "mcp-app",
+                     "sep-1865",
+                     "finops",
+                     "saas",
+                     "cloud-cost",
+                     "cursor",
+                     "claude",
+                     "windsurf",
+                     "antigravity",
+                     "devtools"
+                 ],
+    "dependencies":  {
+
+                     }
+}
